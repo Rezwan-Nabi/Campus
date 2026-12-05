@@ -95,13 +95,3 @@ Open `index.html` in your browser or use the Live Server extension in Visual Stu
 - Improve product discovery through search and filtering.
 - Encourage safer and more organized campus exchanges.
 
-## 👨‍💻 Developer
-
-**Md Rezwan Nabi**
-
-- GitHub: [@Rezwan-Nabi](https://github.com/Rezwan-Nabi)
-- Portfolio: [rezwan-nabi.github.io/portfolio](https://rezwan-nabi.github.io/portfolio/)
-
----
-
-⭐ If you find this project interesting, consider giving the repository a star!
